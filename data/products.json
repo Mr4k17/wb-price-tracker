@@ -1,0 +1,47 @@
+[
+  {
+    "id": "137731719",
+    "platform": "wildberries",
+    "url": "https://www.wildberries.ru/catalog/137731719/detail.aspx",
+    "title": "Линза для масок Tusa Ceos M-212, Geminus M-28",
+    "threshold": 500,
+    "alert_on_historical_min": true,
+    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "184777219",
+    "platform": "wildberries",
+    "url": "https://www.wildberries.ru/catalog/184777219/detail.aspx",
+    "title": "Стартер AUDI A5-S5 COUPE-SPORTBACK (2008>)",
+    "threshold": null,
+    "alert_on_historical_min": true,
+    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "175583381",
+    "platform": "wildberries",
+    "url": "https://www.wildberries.ru/catalog/175583381/detail.aspx",
+    "title": "Пробиотик Gold",
+    "threshold": null,
+    "alert_on_historical_min": true,
+    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "199389613",
+    "platform": "wildberries",
+    "url": "https://www.wildberries.ru/catalog/199389613/detail.aspx",
+    "title": "Чайник заварной с ситом 270 мл",
+    "threshold": null,
+    "alert_on_historical_min": true,
+    "added_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "206866888",
+    "platform": "wildberries",
+    "url": "https://www.wildberries.ru/catalog/206866888/detail.aspx",
+    "title": "Johann Heinrich Voss",
+    "threshold": null,
+    "alert_on_historical_min": true,
+    "added_at": "2026-12-11T00:00:00Z"
+  }
+]
