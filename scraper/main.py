@@ -33,6 +33,9 @@ def process_product(adapter, product: dict, dry_run: bool) -> dict:
     nm_id = result.product_id
 
     state = storage.load_state(nm_id) or storage.new_state(nm_id, product)
+    if state.get("demo"):
+        state["history"] = []
+        state.pop("demo", None)
     state["title"] = product.get("title") or result.title or state.get("title")
     state["url"] = product.get("url") or state.get("url")
     state["platform"] = product.get("platform", "wildberries")

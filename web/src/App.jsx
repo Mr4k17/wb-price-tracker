@@ -67,7 +67,10 @@ function ProductCard({ product, state }) {
   return (
     <a className="card" href={`#/p/${product.id}`}>
       <div className="card-top">
-        <span className="platform">WB</span>
+        <span className="tags">
+          <span className="platform">WB</span>
+          {state?.demo ? <span className="demo-badge">демо</span> : null}
+        </span>
         {stats ? <span className={scoreClass(stats.score)}>{stats.score}</span> : null}
       </div>
       <div className="card-title">{state?.title || product.title}</div>
@@ -106,6 +109,9 @@ function Detail({ product, state }) {
         ← Все товары
       </a>
       <h1>{state?.title || product.title}</h1>
+      {state?.demo ? (
+        <div className="demo-note">Демо-данные: история сгенерирована для примера. Реальные цены появятся после подключения источника.</div>
+      ) : null}
       <div className="detail-head">
         <div className="big-price">{money(current?.price ?? points.at(-1)?.price)}</div>
         {stats ? <span className={scoreClass(stats.score)}>{stats.score} / 100 · {stats.verdict}</span> : null}
@@ -190,6 +196,9 @@ export default function App() {
         <h1>WB Price Tracker</h1>
         <span className="muted">Ульяновск · обновление каждые 6 ч</span>
       </header>
+      {items.some(({ state }) => state?.demo) ? (
+        <div className="demo-note">Показаны демо-данные: история сгенерирована для примера.</div>
+      ) : null}
       <div className="grid">
         {items.map(({ product, state }) => (
           <ProductCard key={product.id} product={product} state={state} />

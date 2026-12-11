@@ -47,15 +47,15 @@ def compute_stats(history: list[dict], price: float, in_stock: bool) -> dict:
 
     score = 0.0
     if in_stock:
-        discount_component = max(0.0, min(100.0, discount_pct)) * 0.7
-        proximity_component = (1.0 - proximity) * 30.0
-        score = round(max(0.0, min(100.0, discount_component + proximity_component)))
+        discount_norm = max(0.0, min(1.0, discount_pct / 30.0))
+        proximity_inv = 1.0 - proximity
+        score = round(max(0.0, min(100.0, discount_norm * 65.0 + proximity_inv * 35.0)))
 
     if not in_stock:
         verdict = "Нет в наличии"
     elif score >= 65:
         verdict = "Брать сейчас"
-    elif score >= 35:
+    elif score >= 40:
         verdict = "Можно подождать"
     else:
         verdict = "Обычная цена"

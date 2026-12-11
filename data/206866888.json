@@ -1,0 +1,757 @@
+{
+  "id": "206866888",
+  "platform": "wildberries",
+  "title": "Johann Heinrich Voss",
+  "currency": "RUB",
+  "url": "https://www.wildberries.ru/catalog/206866888/detail.aspx",
+  "demo": true,
+  "current": {
+    "ts": "2026-12-11T09:00:00Z",
+    "price": 3731,
+    "in_stock": true,
+    "rating": 4.3,
+    "source": "demo"
+  },
+  "stats": {
+    "min": 3586.0,
+    "median_30": 4163.5,
+    "median_90": 3999.5,
+    "baseline": 3999.5,
+    "discount_pct": 6.7,
+    "score": 37,
+    "verdict": "Обычная цена"
+  },
+  "alerts": {
+    "last_price": null,
+    "last_ts": null,
+    "last_min": null
+  },
+  "history": [
+    {
+      "ts": "2026-08-13T09:00:00Z",
+      "price": 3678,
+      "in_stock": true,
+      "rating": 4.6
+    },
+    {
+      "ts": "2026-08-14T09:00:00Z",
+      "price": 3832,
+      "in_stock": true,
+      "rating": 4.4
+    },
+    {
+      "ts": "2026-08-15T09:00:00Z",
+      "price": 3800,
+      "in_stock": true,
+      "rating": 4.4
+    },
+    {
+      "ts": "2026-08-16T09:00:00Z",
+      "price": 3811,
+      "in_stock": true,
+      "rating": 4.4
+    },
+    {
+      "ts": "2026-08-17T09:00:00Z",
+      "price": 3715,
+      "in_stock": true,
+      "rating": 4.8
+    },
+    {
+      "ts": "2026-08-18T09:00:00Z",
+      "price": 3824,
+      "in_stock": true,
+      "rating": 4.5
+    },
+    {
+      "ts": "2026-08-19T09:00:00Z",
+      "price": 3872,
+      "in_stock": true,
+      "rating": 4.5
+    },
+    {
+      "ts": "2026-08-20T09:00:00Z",
+      "price": 3878,
+      "in_stock": true,
+      "rating": 4.8
+    },
+    {
+      "ts": "2026-08-21T09:00:00Z",
+      "price": 3862,
+      "in_stock": true,
+      "rating": 4.6
+    },
+    {
+      "ts": "2026-08-22T09:00:00Z",
+      "price": 3894,
+      "in_stock": true,
+      "rating": 4.4
+    },
+    {
+      "ts": "2026-08-23T09:00:00Z",
+      "price": 3793,
+      "in_stock": true,
+      "rating": 4.4
+    },
+    {
+      "ts": "2026-08-24T09:00:00Z",
+      "price": 3895,
+      "in_stock": true,
+      "rating": 4.7
+    },
+    {
+      "ts": "2026-08-25T09:00:00Z",
+      "price": 3875,
+      "in_stock": false,
+      "rating": 4.8
+    },
+    {
+      "ts": "2026-08-26T09:00:00Z",
+      "price": 3895,
+      "in_stock": true,
+      "rating": 4.4
+    },
+    {
+      "ts": "2026-08-27T09:00:00Z",
+      "price": 4016,
+      "in_stock": true,
+      "rating": 4.3
+    },
+    {
+      "ts": "2026-08-28T09:00:00Z",
+      "price": 3983,
+      "in_stock": true,
+      "rating": 4.8
+    },
+    {
+      "ts": "2026-08-29T09:00:00Z",
+      "price": 4012,
+      "in_stock": true,
+      "rating": 4.3
+    },
+    {
+      "ts": "2026-08-30T09:00:00Z",
+      "price": 4022,
+      "in_stock": true,
+      "rating": 4.2
+    },
+    {
+      "ts": "2026-08-31T09:00:00Z",
+      "price": 3957,
+      "in_stock": true,
+      "rating": 4.5
+    },
+    {
+      "ts": "2026-09-01T09:00:00Z",
+      "price": 4029,
+      "in_stock": true,
+      "rating": 4.6
+    },
+    {
+      "ts": "2026-09-02T09:00:00Z",
+      "price": 4097,
+      "in_stock": true,
+      "rating": 4.5
+    },
+    {
+      "ts": "2026-09-03T09:00:00Z",
+      "price": 4131,
+      "in_stock": true,
+      "rating": 4.6
+    },
+    {
+      "ts": "2026-09-04T09:00:00Z",
+      "price": 4092,
+      "in_stock": true,
+      "rating": 4.4
+    },
+    {
+      "ts": "2026-09-05T09:00:00Z",
+      "price": 4065,
+      "in_stock": true,
+      "rating": 4.5
+    },
+    {
+      "ts": "2026-09-06T09:00:00Z",
+      "price": 4126,
+      "in_stock": true,
+      "rating": 4.4
+    },
+    {
+      "ts": "2026-09-07T09:00:00Z",
+      "price": 4122,
+      "in_stock": true,
+      "rating": 4.9
+    },
+    {
+      "ts": "2026-09-08T09:00:00Z",
+      "price": 4140,
+      "in_stock": true,
+      "rating": 4.5
+    },
+    {
+      "ts": "2026-09-09T09:00:00Z",
+      "price": 4127,
+      "in_stock": true,
+      "rating": 4.5
+    },
+    {
+      "ts": "2026-09-10T09:00:00Z",
+      "price": 4263,
+      "in_stock": true,
+      "rating": 4.3
+    },
+    {
+      "ts": "2026-09-11T09:00:00Z",
+      "price": 4238,
+      "in_stock": true,
+      "rating": 4.4
+    },
+    {
+      "ts": "2026-09-12T09:00:00Z",
+      "price": 4192,
+      "in_stock": true,
+      "rating": 4.6
+    },
+    {
+      "ts": "2026-09-13T09:00:00Z",
+      "price": 4285,
+      "in_stock": true,
+      "rating": 4.7
+    },
+    {
+      "ts": "2026-09-14T09:00:00Z",
+      "price": 4295,
+      "in_stock": true,
+      "rating": 4.8
+    },
+    {
+      "ts": "2026-09-15T09:00:00Z",
+      "price": 4230,
+      "in_stock": true,
+      "rating": 4.3
+    },
+    {
+      "ts": "2026-09-16T09:00:00Z",
+      "price": 4172,
+      "in_stock": true,
+      "rating": 4.2
+    },
+    {
+      "ts": "2026-09-17T09:00:00Z",
+      "price": 4236,
+      "in_stock": true,
+      "rating": 4.8
+    },
+    {
+      "ts": "2026-09-18T09:00:00Z",
+      "price": 4232,
+      "in_stock": true,
+      "rating": 4.3
+    },
+    {
+      "ts": "2026-09-19T09:00:00Z",
+      "price": 4188,
+      "in_stock": true,
+      "rating": 4.7
+    },
+    {
+      "ts": "2026-09-20T09:00:00Z",
+      "price": 4215,
+      "in_stock": true,
+      "rating": 4.8
+    },
+    {
+      "ts": "2026-09-21T09:00:00Z",
+      "price": 4133,
+      "in_stock": true,
+      "rating": 4.6
+    },
+    {
+      "ts": "2026-09-22T09:00:00Z",
+      "price": 4182,
+      "in_stock": true,
+      "rating": 4.4
+    },
+    {
+      "ts": "2026-09-23T09:00:00Z",
+      "price": 4238,
+      "in_stock": true,
+      "rating": 4.6
+    },
+    {
+      "ts": "2026-09-24T09:00:00Z",
+      "price": 4112,
+      "in_stock": true,
+      "rating": 4.5
+    },
+    {
+      "ts": "2026-09-25T09:00:00Z",
+      "price": 4213,
+      "in_stock": true,
+      "rating": 4.3
+    },
+    {
+      "ts": "2026-09-26T09:00:00Z",
+      "price": 4075,
+      "in_stock": true,
+      "rating": 4.4
+    },
+    {
+      "ts": "2026-09-27T09:00:00Z",
+      "price": 4145,
+      "in_stock": true,
+      "rating": 4.9
+    },
+    {
+      "ts": "2026-09-28T09:00:00Z",
+      "price": 4156,
+      "in_stock": true,
+      "rating": 4.4
+    },
+    {
+      "ts": "2026-09-29T09:00:00Z",
+      "price": 4094,
+      "in_stock": true,
+      "rating": 4.3
+    },
+    {
+      "ts": "2026-09-30T09:00:00Z",
+      "price": 4021,
+      "in_stock": true,
+      "rating": 4.6
+    },
+    {
+      "ts": "2026-10-01T09:00:00Z",
+      "price": 3978,
+      "in_stock": true,
+      "rating": 4.3
+    },
+    {
+      "ts": "2026-10-02T09:00:00Z",
+      "price": 4035,
+      "in_stock": true,
+      "rating": 4.6
+    },
+    {
+      "ts": "2026-10-03T09:00:00Z",
+      "price": 4042,
+      "in_stock": true,
+      "rating": 4.8
+    },
+    {
+      "ts": "2026-10-04T09:00:00Z",
+      "price": 3891,
+      "in_stock": false,
+      "rating": 4.6
+    },
+    {
+      "ts": "2026-10-05T09:00:00Z",
+      "price": 3957,
+      "in_stock": true,
+      "rating": 4.7
+    },
+    {
+      "ts": "2026-10-06T09:00:00Z",
+      "price": 3910,
+      "in_stock": true,
+      "rating": 4.5
+    },
+    {
+      "ts": "2026-10-07T09:00:00Z",
+      "price": 3923,
+      "in_stock": true,
+      "rating": 4.9
+    },
+    {
+      "ts": "2026-10-08T09:00:00Z",
+      "price": 3880,
+      "in_stock": true,
+      "rating": 4.7
+    },
+    {
+      "ts": "2026-10-09T09:00:00Z",
+      "price": 3831,
+      "in_stock": true,
+      "rating": 4.2
+    },
+    {
+      "ts": "2026-10-10T09:00:00Z",
+      "price": 3836,
+      "in_stock": true,
+      "rating": 4.3
+    },
+    {
+      "ts": "2026-10-11T09:00:00Z",
+      "price": 3846,
+      "in_stock": true,
+      "rating": 4.7
+    },
+    {
+      "ts": "2026-10-12T09:00:00Z",
+      "price": 3851,
+      "in_stock": true,
+      "rating": 4.9
+    },
+    {
+      "ts": "2026-10-13T09:00:00Z",
+      "price": 3741,
+      "in_stock": true,
+      "rating": 4.6
+    },
+    {
+      "ts": "2026-10-14T09:00:00Z",
+      "price": 3758,
+      "in_stock": true,
+      "rating": 4.4
+    },
+    {
+      "ts": "2026-10-15T09:00:00Z",
+      "price": 3736,
+      "in_stock": true,
+      "rating": 4.4
+    },
+    {
+      "ts": "2026-10-16T09:00:00Z",
+      "price": 3749,
+      "in_stock": true,
+      "rating": 4.4
+    },
+    {
+      "ts": "2026-10-17T09:00:00Z",
+      "price": 3819,
+      "in_stock": true,
+      "rating": 4.4
+    },
+    {
+      "ts": "2026-10-18T09:00:00Z",
+      "price": 3768,
+      "in_stock": true,
+      "rating": 4.7
+    },
+    {
+      "ts": "2026-10-19T09:00:00Z",
+      "price": 3752,
+      "in_stock": true,
+      "rating": 4.5
+    },
+    {
+      "ts": "2026-10-20T09:00:00Z",
+      "price": 3720,
+      "in_stock": false,
+      "rating": 4.9
+    },
+    {
+      "ts": "2026-10-21T09:00:00Z",
+      "price": 3752,
+      "in_stock": true,
+      "rating": 4.4
+    },
+    {
+      "ts": "2026-10-22T09:00:00Z",
+      "price": 3730,
+      "in_stock": true,
+      "rating": 4.5
+    },
+    {
+      "ts": "2026-10-23T09:00:00Z",
+      "price": 3820,
+      "in_stock": true,
+      "rating": 4.5
+    },
+    {
+      "ts": "2026-10-24T09:00:00Z",
+      "price": 3771,
+      "in_stock": true,
+      "rating": 4.5
+    },
+    {
+      "ts": "2026-10-25T09:00:00Z",
+      "price": 3834,
+      "in_stock": true,
+      "rating": 4.7
+    },
+    {
+      "ts": "2026-10-26T09:00:00Z",
+      "price": 3762,
+      "in_stock": true,
+      "rating": 4.6
+    },
+    {
+      "ts": "2026-10-27T09:00:00Z",
+      "price": 3747,
+      "in_stock": true,
+      "rating": 4.3
+    },
+    {
+      "ts": "2026-10-28T09:00:00Z",
+      "price": 3810,
+      "in_stock": true,
+      "rating": 4.4
+    },
+    {
+      "ts": "2026-10-29T09:00:00Z",
+      "price": 3902,
+      "in_stock": true,
+      "rating": 4.3
+    },
+    {
+      "ts": "2026-10-30T09:00:00Z",
+      "price": 3916,
+      "in_stock": true,
+      "rating": 4.8
+    },
+    {
+      "ts": "2026-10-31T09:00:00Z",
+      "price": 3832,
+      "in_stock": true,
+      "rating": 4.7
+    },
+    {
+      "ts": "2026-11-01T09:00:00Z",
+      "price": 3828,
+      "in_stock": true,
+      "rating": 4.6
+    },
+    {
+      "ts": "2026-11-02T09:00:00Z",
+      "price": 3823,
+      "in_stock": true,
+      "rating": 4.4
+    },
+    {
+      "ts": "2026-11-03T09:00:00Z",
+      "price": 3912,
+      "in_stock": true,
+      "rating": 4.6
+    },
+    {
+      "ts": "2026-11-04T09:00:00Z",
+      "price": 3940,
+      "in_stock": true,
+      "rating": 4.6
+    },
+    {
+      "ts": "2026-11-05T09:00:00Z",
+      "price": 3586,
+      "in_stock": true,
+      "rating": 4.7
+    },
+    {
+      "ts": "2026-11-06T09:00:00Z",
+      "price": 3629,
+      "in_stock": true,
+      "rating": 4.8
+    },
+    {
+      "ts": "2026-11-07T09:00:00Z",
+      "price": 3688,
+      "in_stock": true,
+      "rating": 4.4
+    },
+    {
+      "ts": "2026-11-08T09:00:00Z",
+      "price": 3755,
+      "in_stock": true,
+      "rating": 4.7
+    },
+    {
+      "ts": "2026-11-09T09:00:00Z",
+      "price": 3803,
+      "in_stock": true,
+      "rating": 4.8
+    },
+    {
+      "ts": "2026-11-10T09:00:00Z",
+      "price": 3783,
+      "in_stock": true,
+      "rating": 4.2
+    },
+    {
+      "ts": "2026-11-11T09:00:00Z",
+      "price": 3763,
+      "in_stock": true,
+      "rating": 4.7
+    },
+    {
+      "ts": "2026-11-12T09:00:00Z",
+      "price": 4150,
+      "in_stock": true,
+      "rating": 4.7
+    },
+    {
+      "ts": "2026-11-13T09:00:00Z",
+      "price": 4138,
+      "in_stock": true,
+      "rating": 4.6
+    },
+    {
+      "ts": "2026-11-14T09:00:00Z",
+      "price": 4161,
+      "in_stock": true,
+      "rating": 4.3
+    },
+    {
+      "ts": "2026-11-15T09:00:00Z",
+      "price": 4187,
+      "in_stock": false,
+      "rating": 4.9
+    },
+    {
+      "ts": "2026-11-16T09:00:00Z",
+      "price": 4111,
+      "in_stock": false,
+      "rating": 4.4
+    },
+    {
+      "ts": "2026-11-17T09:00:00Z",
+      "price": 4130,
+      "in_stock": true,
+      "rating": 4.5
+    },
+    {
+      "ts": "2026-11-18T09:00:00Z",
+      "price": 4242,
+      "in_stock": true,
+      "rating": 4.8
+    },
+    {
+      "ts": "2026-11-19T09:00:00Z",
+      "price": 4245,
+      "in_stock": true,
+      "rating": 4.3
+    },
+    {
+      "ts": "2026-11-20T09:00:00Z",
+      "price": 4169,
+      "in_stock": true,
+      "rating": 4.7
+    },
+    {
+      "ts": "2026-11-21T09:00:00Z",
+      "price": 4226,
+      "in_stock": true,
+      "rating": 4.3
+    },
+    {
+      "ts": "2026-11-22T09:00:00Z",
+      "price": 4292,
+      "in_stock": true,
+      "rating": 4.4
+    },
+    {
+      "ts": "2026-11-23T09:00:00Z",
+      "price": 4272,
+      "in_stock": true,
+      "rating": 4.7
+    },
+    {
+      "ts": "2026-11-24T09:00:00Z",
+      "price": 4260,
+      "in_stock": true,
+      "rating": 4.3
+    },
+    {
+      "ts": "2026-11-25T09:00:00Z",
+      "price": 4187,
+      "in_stock": true,
+      "rating": 4.4
+    },
+    {
+      "ts": "2026-11-26T09:00:00Z",
+      "price": 4300,
+      "in_stock": true,
+      "rating": 4.4
+    },
+    {
+      "ts": "2026-11-27T09:00:00Z",
+      "price": 4172,
+      "in_stock": true,
+      "rating": 4.4
+    },
+    {
+      "ts": "2026-11-28T09:00:00Z",
+      "price": 4187,
+      "in_stock": true,
+      "rating": 4.8
+    },
+    {
+      "ts": "2026-11-29T09:00:00Z",
+      "price": 4166,
+      "in_stock": true,
+      "rating": 4.7
+    },
+    {
+      "ts": "2026-11-30T09:00:00Z",
+      "price": 4172,
+      "in_stock": true,
+      "rating": 4.8
+    },
+    {
+      "ts": "2026-12-01T09:00:00Z",
+      "price": 4251,
+      "in_stock": true,
+      "rating": 4.4
+    },
+    {
+      "ts": "2026-12-02T09:00:00Z",
+      "price": 4131,
+      "in_stock": true,
+      "rating": 4.4
+    },
+    {
+      "ts": "2026-12-03T09:00:00Z",
+      "price": 4140,
+      "in_stock": true,
+      "rating": 4.5
+    },
+    {
+      "ts": "2026-12-04T09:00:00Z",
+      "price": 4085,
+      "in_stock": true,
+      "rating": 4.9
+    },
+    {
+      "ts": "2026-12-05T09:00:00Z",
+      "price": 4146,
+      "in_stock": true,
+      "rating": 4.6
+    },
+    {
+      "ts": "2026-12-06T09:00:00Z",
+      "price": 4109,
+      "in_stock": true,
+      "rating": 4.7
+    },
+    {
+      "ts": "2026-12-07T09:00:00Z",
+      "price": 3761,
+      "in_stock": true,
+      "rating": 4.2
+    },
+    {
+      "ts": "2026-12-08T09:00:00Z",
+      "price": 3721,
+      "in_stock": true,
+      "rating": 4.3
+    },
+    {
+      "ts": "2026-12-09T09:00:00Z",
+      "price": 3757,
+      "in_stock": false,
+      "rating": 4.6
+    },
+    {
+      "ts": "2026-12-10T09:00:00Z",
+      "price": 3761,
+      "in_stock": true,
+      "rating": 4.9
+    },
+    {
+      "ts": "2026-12-11T09:00:00Z",
+      "price": 3731,
+      "in_stock": true,
+      "rating": 4.3
+    }
+  ]
+}

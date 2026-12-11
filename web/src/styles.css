@@ -92,6 +92,34 @@ h1 {
   border-radius: 6px;
 }
 
+.tags {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.demo-badge {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--amber);
+  border: 1px solid rgba(224, 160, 43, 0.5);
+  background: rgba(224, 160, 43, 0.12);
+  padding: 1px 6px;
+  border-radius: 6px;
+}
+
+.demo-note {
+  background: rgba(224, 160, 43, 0.1);
+  border: 1px solid rgba(224, 160, 43, 0.35);
+  color: #e0b46b;
+  font-size: 13px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  margin-bottom: 14px;
+}
+
 .card-title {
   font-size: 14px;
   line-height: 1.35;
