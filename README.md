@@ -157,6 +157,18 @@ Android/Termux: `pkg install python git`, затем те же шаги; label `
 
 Если цены с раннера недоступны — задайте `WB_PROXY_URL` (residential proxy). Адаптер использует его и в HTTP, и в Playwright.
 
+## Termux: быстрый тест парсера
+
+На телефоне (Termux ходит в сеть напрямую, часто с жилого/мобильного IP):
+
+```bash
+pkg update -y && pkg install -y python git curl
+git clone https://github.com/Mr4k17/wb-price-tracker ~/wb-price-tracker
+bash ~/wb-price-tracker/scripts/termux-test.sh
+```
+
+Скрипт ставит `httpx` (браузер не нужен), показывает публичный IP, гоняет `scraper.probe` и `scraper.main --dry-run` (без записи и алертов) и печатает вердикт: цены доступны с этой сети или нет. Можно передать свой `nmId`: `bash scripts/termux-test.sh 175583381`.
+
 ## Алерты
 
 - Цена `<= threshold` (если `in_stock`).
