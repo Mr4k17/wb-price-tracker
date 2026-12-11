@@ -85,6 +85,10 @@ mkdir -p public && cp -r ../data public/data
 npm run dev
 ```
 
+## Демо-данные
+
+Чтобы посмотреть сайт до подключения источника цен, в `data/` лежит сгенерированная история с флагом `"demo": true` (на карточках бейдж «демо»). Пересоздать: `python scripts/make-demo-data.py`. Удалить: `git rm data/<nmId>.json` (кроме `data/products.json`). При первом успешном реальном сборе скрапер сам очищает демо-историю товара.
+
 ## Добавить товар
 
 1. Узнайте `nmId` из ссылки: `https://www.wildberries.ru/catalog/<nmId>/detail.aspx`.
