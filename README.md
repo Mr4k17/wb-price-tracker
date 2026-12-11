@@ -54,9 +54,11 @@ data/
   <nmId>.json          история
 web/                   статический сайт (Vite + React)
 .github/workflows/
-  scrape.yml           cron + ручной запуск + коммит data
-  probe.yml            ручная диагностика
-  pages.yml            сборка и деплой сайта
+  scrape-selfhosted.yml  cron 6 ч на self-hosted (жилой IP, без браузера)
+  scrape.yml             ручной запуск на облаке (нужен прокси)
+  probe-selfhosted.yml   диагностика на self-hosted
+  probe.yml              диагностика на облаке
+  pages.yml              сборка и деплой сайта
 ```
 
 ## Локальный запуск
@@ -128,9 +130,30 @@ npm run dev
 2. **Settings → Secrets and variables → Actions → Secrets**: `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` (и опционально `WB_PROXY_URL`).
 3. **Variables** (опционально, регион): `WB_REGION_NAME=Ульяновск`, `WB_REGION_LAT=54.3142`, `WB_REGION_LON=48.4031`.
 4. **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-5. Запустите **Probe WB access** — проверить, видит ли раннер цены.
-6. Запустите **Scrape Wildberries prices** (можно с `dry_run=true`).
+5. Настройте self-hosted runner (ниже) и запустите **Probe WB (self-hosted)**.
+6. Запустите **Scrape WB (self-hosted / local IP)** (можно с `dry_run=true`).
 7. Сайт появится на `https://<user>.github.io/<repo>/`.
+
+## Self-hosted runner (режим по умолчанию)
+
+Цены снимаются на машине с жилым/мобильным IP — там `card.wb.ru` доступен, браузер не нужен.
+
+1. **Settings → Actions → Runners → New self-hosted runner** (Linux), скопируйте команды оттуда.
+2. На машине (нужны `python3.11` и `git`):
+   ```bash
+   mkdir actions-runner && cd actions-runner
+   curl -o actions-runner-linux-x64.tar.gz -L <URL из GitHub>
+   tar xzf actions-runner-linux-x64.tar.gz
+   ./config.sh --url https://github.com/Mr4k17/wb-price-tracker \
+       --token <TOKEN> --labels wb --name wb-local
+   ./run.sh          # или: ./svc.sh install && ./svc.sh start
+   ```
+3. Запустите **Probe WB (self-hosted)** — ждём `[ok] fetch succeeded via json`.
+4. Дальше **Scrape WB (self-hosted / local IP)** идёт по cron каждые 6 ч и коммитит `data/`.
+
+Android/Termux: `pkg install python git`, затем те же шаги; label `wb`.
+
+Облачный **Scrape Wildberries prices** оставлен ручным (`workflow_dispatch`): при заданном `WB_PROXY_URL` он заработает и без runner.
 
 Если цены с раннера недоступны — задайте `WB_PROXY_URL` (residential proxy). Адаптер использует его и в HTTP, и в Playwright.
 
