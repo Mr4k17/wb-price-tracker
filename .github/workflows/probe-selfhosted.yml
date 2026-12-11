@@ -32,4 +32,6 @@ jobs:
           WB_REGION_NAME: ${{ vars.WB_REGION_NAME }}
           WB_REGION_LAT: ${{ vars.WB_REGION_LAT }}
           WB_REGION_LON: ${{ vars.WB_REGION_LON }}
+          WB_RELAY_URL: ${{ secrets.WB_RELAY_URL }}
+          WB_RELAY_KEY: ${{ secrets.WB_RELAY_KEY }}
         run: python -m scraper.probe "${{ inputs.nm_id }}"

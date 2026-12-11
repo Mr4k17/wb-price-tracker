@@ -64,6 +64,15 @@ def main(argv: list[str] | None = None) -> int:
             print(f"[fail] {urlparse(url).hostname}: {exc}")
             report.setdefault("json_endpoints", []).append({"url": url, "error": str(exc)})
 
+    if config.RELAY_URL:
+        try:
+            parsed = adapter._fetch_relay(nm_id, report.get("dest", "-1257786"))
+            report["relay"] = parsed
+            print(f"[ok] relay -> {parsed}")
+        except Exception as exc:
+            report["relay_error"] = str(exc)
+            print(f"[fail] relay: {exc}")
+
     if config.USE_PLAYWRIGHT:
         try:
             parsed = adapter._fetch_playwright(nm_id, report.get("dest", "-1257786"), None)

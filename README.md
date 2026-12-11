@@ -173,6 +173,25 @@ bash ~/wb-price-tracker/scripts/termux-test.sh
 
 Скрипт ставит `httpx` (браузер не нужен), показывает публичный IP, гоняет `scraper.probe` и `scraper.main --dry-run` (без записи и алертов) и печатает вердикт: цены доступны с этой сети или нет. Можно передать свой `nmId`: `bash scripts/termux-test.sh 175583381`.
 
+## Бесплатный релей (без платного прокси)
+
+Если нет резидентного прокси, можно поднять бесплатный релей на своём аккаунте: он запрашивает `card.wb.ru` и отдаёт JSON, а GitHub Actions вызывает его. Код лежит в `relay/`.
+
+**Вариант 1 — Google Apps Script (бесплатно, без карты):**
+1. Открой script.google.com → новый проект → вставь `relay/apps-script.js`.
+2. `Deploy` → `New deployment` → тип `Web app`, `Execute as: Me`, `Who has access: Anyone`.
+3. Скопируй URL, заканчивающийся на `/exec`.
+4. Добавь секрет `WB_RELAY_URL` = этот URL (и `WB_RELAY_KEY`, если задал его в скрипте).
+5. Запусти **Probe WB access** и смотри `[ok] relay -> {...}`.
+
+**Вариант 2 — Cloudflare Worker (бесплатно, 100k запросов/день):**
+1. dash.cloudflare.com → Workers & Pages → Create Worker → вставь `relay/cloudflare-worker.js`.
+2. Deploy, скопируй URL.
+3. Добавь секрет `WB_RELAY_URL` = этот URL.
+4. Запусти **Probe WB access**.
+
+Важно: WB может блокировать и эти IP (Cloudflare/Google). Probe покажет: `[ok] relay` — работает, `[fail] relay` — egress заблокирован, пробуй второй вариант или домашний runner.
+
 ## Алерты
 
 - Цена `<= threshold` (если `in_stock`).

@@ -31,4 +31,6 @@ jobs:
       - name: Probe
         env:
           WB_PROXY_URL: ${{ secrets.WB_PROXY_URL }}
+          WB_RELAY_URL: ${{ secrets.WB_RELAY_URL }}
+          WB_RELAY_KEY: ${{ secrets.WB_RELAY_KEY }}
         run: python -m scraper.probe "${{ inputs.nm_id }}"

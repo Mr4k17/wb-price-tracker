@@ -18,6 +18,9 @@ USE_PLAYWRIGHT = os.environ.get("WB_USE_PLAYWRIGHT", "1") not in ("0", "false", 
 PLAYWRIGHT_TIMEOUT_MS = int(os.environ.get("WB_PLAYWRIGHT_TIMEOUT_MS", "45000"))
 PROXY_URL = os.environ.get("WB_PROXY_URL", "").strip() or None
 
+RELAY_URL = os.environ.get("WB_RELAY_URL", "").strip() or None
+RELAY_KEY = os.environ.get("WB_RELAY_KEY", "").strip() or None
+
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT_DIR, "data")
 PRODUCTS_FILE = os.path.join(DATA_DIR, "products.json")

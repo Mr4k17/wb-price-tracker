@@ -195,6 +195,13 @@ class WildberriesAdapter:
             title = title or metadata["title"]
 
         errors: list[str] = []
+        if config.RELAY_URL:
+            try:
+                parsed = self._fetch_relay(nm_id, dest)
+                return self._build(product, nm_id, title, parsed, "relay", warnings)
+            except Exception as exc:
+                errors.append(f"relay: {exc}")
+
         for attempt in range(1, config.MAX_RETRIES + 1):
             try:
                 parsed = self._fetch_json(nm_id, dest)
@@ -228,6 +235,21 @@ class WildberriesAdapter:
             source=source,
             warnings=warnings,
         )
+
+    def _fetch_relay(self, nm_id: str, dest: str) -> dict:
+        if not config.RELAY_URL:
+            raise AdapterError("relay not configured")
+        card_url = self._detail_url(nm_id, dest)
+        params = {"url": card_url}
+        if config.RELAY_KEY:
+            params["key"] = config.RELAY_KEY
+        r = self._client.get(config.RELAY_URL, params=params, timeout=config.HTTP_TIMEOUT + 20)
+        if r.status_code != 200 or not r.content:
+            raise AdapterError(f"relay HTTP {r.status_code}")
+        data = r.json()
+        if isinstance(data, str):
+            data = json.loads(data)
+        return _parse_products_json(data)
 
     def _fetch_json(self, nm_id: str, dest: str) -> dict:
         last_exc: Optional[Exception] = None
