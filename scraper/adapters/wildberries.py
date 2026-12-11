@@ -263,7 +263,7 @@ class WildberriesAdapter:
 
     def _fetch_playwright(self, nm_id: str, dest: str, url: Optional[str]) -> dict:
         try:
-            from playwright.sync_api import sync_playwright
+            from playwright.sync_api import sync_playwright, TimeoutError as PWTimeout
         except ImportError as exc:
             raise AdapterError("playwright not installed") from exc
 
@@ -272,15 +272,24 @@ class WildberriesAdapter:
         captured: dict = {}
 
         def on_response(resp):
-            if "detail" in resp.url and ("card.wb.ru" in resp.url or "u-card.wb.ru" in resp.url) and not captured:
+            if "detail" in resp.url and ("card.wb.ru" in resp.url or "u-card.wb.ru" in resp.url) and not captured.get("json"):
                 try:
                     if resp.status == 200:
                         captured["json"] = resp.json()
                 except Exception:
                     pass
 
-        launch_args = ["--no-sandbox", "--disable-dev-shm-usage", "--disable-gpu"]
+        launch_args = [
+            "--no-sandbox",
+            "--disable-dev-shm-usage",
+            "--disable-gpu",
+            "--disable-blink-features=AutomationControlled",
+        ]
         proxy = {"server": config.PROXY_URL} if config.PROXY_URL else None
+        price_selector = (
+            "ins.price-block__final-price, .price-block__final-price, "
+            "[class*='final-price'], [class*='PriceBlock'], [data-testid*='price']"
+        )
 
         with sync_playwright() as pw:
             browser = pw.chromium.launch(headless=True, args=launch_args, proxy=proxy)
@@ -288,24 +297,37 @@ class WildberriesAdapter:
                 user_agent=USER_AGENT,
                 locale="ru-RU",
                 viewport={"width": 1280, "height": 900},
+                extra_http_headers={"Accept-Language": "ru-RU,ru;q=0.9,en;q=0.8"},
+            )
+            context.add_init_script(
+                "Object.defineProperty(navigator,'webdriver',{get:()=>undefined});"
             )
             page = context.new_page()
             page.on("response", on_response)
             try:
-                page.goto(target, wait_until="domcontentloaded", timeout=config.PLAYWRIGHT_TIMEOUT_MS)
-                page.wait_for_timeout(4000)
-                if not captured:
+                resp = page.goto(target, wait_until="domcontentloaded", timeout=config.PLAYWRIGHT_TIMEOUT_MS)
+                doc_status = resp.status if resp else None
+                log.info("playwright: doc_status=%s url=%s", doc_status, page.url)
+                try:
+                    page.wait_for_selector(price_selector, timeout=15000)
+                except PWTimeout:
+                    log.info("playwright: price selector not found after 15s")
+                log.info("playwright: title=%r body_len=%d", page.title(), len(page.content() or ""))
+
+                if not captured.get("json"):
                     try:
                         result = page.evaluate(
                             """async (u) => { const r = await fetch(u, {credentials:'include'});
                                return {status: r.status, text: await r.text()}; }""",
                             detail,
                         )
-                        if result and result.get("status") == 200 and result.get("text"):
-                            captured["json"] = json.loads(result["text"])
+                        body = (result or {}).get("text") or ""
+                        log.info("playwright: in-page fetch status=%s body=%r", (result or {}).get("status"), body[:160])
+                        if (result or {}).get("status") == 200 and body:
+                            captured["json"] = json.loads(body)
                     except Exception as exc:
-                        log.debug("in-page fetch failed: %s", exc)
-                if not captured:
+                        log.info("playwright: in-page fetch failed: %s", exc)
+                if not captured.get("json"):
                     dom = self._extract_from_dom(page)
                     if dom:
                         return dom
